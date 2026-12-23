@@ -2,10 +2,7 @@
 
 ---
 
-Our software is open-core. That means there are features that you can use for free, and features you can only access by purchasing. Our goal with this split was to have:
-- a simplified version, that includes what most admin panels absolutely need, in `backpack\crud`; <span class="badge badge-pill badge-success">FREE</span>
-- a plug-and-play add-on, that adds features for more complex use cases, in `backpack\pro`; <span class="badge badge-pill badge-info">PRO</span>
-- add-ons to help in corner cases (both FREE and PAID);
+Backpack is open-core: `backpack/crud` and many official add-ons are free, while `backpack/pro` and other premium add-ons offer features for more complex projects.
 
 You do not _need to_ purchase anything from us. But we hope that:
 - if you're making money from your project, as soon as you need _one_ paid feature, you can justify its cost, to save the time it takes to build that yourself;
@@ -14,14 +11,14 @@ You do not _need to_ purchase anything from us. But we hope that:
 <a name="feature-list"></a>
 ## Features
 
-Everywhere in our docs, you'll see the <span class="badge badge-pill badge-info">PRO</span> label if it needs the `backpack\pro` add-on. Everything else is free, as part of `backpack\crud`. Here's a comparison table of all features, so you can easily understand what will be a good fit for you:
+The table compares Free with paid features and add-ons. The badges identify the bundle that includes the feature, so you can easily understand what will be a good fit for you:
 
 <table class="table table-sm table-striped table-hover">
   <thead>
     <tr>
       <th></th>
       <th class="text-center">Backpack\CRUD</th>
-      <th class="text-center">Backpack\CRUD + <br>Backpack\PRO</th>
+      <th class="text-center">Backpack\CRUD + <br>Add-Ons</th>
     </tr>
   </thead>
   <tbody>
@@ -194,6 +191,186 @@ Everywhere in our docs, you'll see the <span class="badge badge-pill badge-info"
       <td class="text-center">-</td>
       <td class="text-center"><a href="/docs/7.x/crud-operation-inline-create" class="badge badge-info text-white" data-toggle="tooltip" title="Empower your admins to add related entries in a modal, without leaving the main form!">PRO</a></td>
     </tr>
+    <tr>
+      <td> &nbsp; - <a href="/docs/7.x/crud-operation-trash">Trash and BulkTrash Operations</a></td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-info">PRO</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="/docs/7.x/crud-operation-ajax-upload">AjaxUpload Operation</a></td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-info">PRO</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="/docs/7.x/generating-code">CLI code generation</a></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td><strong>Official Add-ons</strong></td>
+      <td class="text-center"></td>
+      <td class="text-center"></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/PermissionManager">PermissionManager</a> - manage users, roles and permissions</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/translation-manager">TranslationManager</a> - translate application strings</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/language-switcher">Language Switcher</a> - switch the admin UI language</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/Settings">Settings</a> - manage site-wide settings</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/PageManager">PageManager</a> - manage pages using templates</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/MenuCRUD">MenuCRUD</a> - manage and reorder menu items</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/NewsCRUD">NewsCRUD</a> - manage news articles, categories and tags</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/FileManager">FileManager</a> - manage files and folders</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/LogManager">LogManager</a> - preview Laravel logs</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/BackupManager">BackupManager</a> - manage file and database backups</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/download-operation">Download Operation</a> - download PDFs for entries</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/medialibrary-uploaders">MediaLibrary Uploaders</a> - attach media to models</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/pan-panel">PAN Panel</a> - view PAN analytics</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/activity-log">Activity Log</a> - see who changed what and when</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="/docs/7.x/crud-operation-revisions">Revise Operation</a> - review and undo entry changes</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/ckeditor-field">CKEditor field</a> - edit rich text</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://github.com/Laravel-Backpack/tinymce-field">TinyMCE field</a> - edit rich text</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://backpackforlaravel.com/products/dataform-modal">DataForm Modal</a> - open forms in modal dialogs</td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-primary">SILVER</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://backpackforlaravel.com/products/devtools">DevTools (Web UI)</a> - generate code in the browser</td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-warning">GOLD</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://backpackforlaravel.com/products/test-generators">Test Generators</a> - generate starter tests for CRUDs</td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-warning">GOLD</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://backpackforlaravel.com/products/multi-auth">Multi-Auth</a> - add 2FA, passkeys, magic links and social login</td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-warning">GOLD</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://backpackforlaravel.com/products/omnisearch">Omni Search</a> - global search and command palette (Gold exclusive)</td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-warning">GOLD</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://backpackforlaravel.com/products/editable-columns">EditableColumns</a> - edit entries from the table</td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-warning">GOLD</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://backpackforlaravel.com/products/calendar-operation">CalendarOperation</a> - view and edit entries on a calendar</td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-warning">GOLD</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://backpackforlaravel.com/products/report-operation">Report Operation</a> - build reports with filterable metrics</td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-warning">GOLD</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://backpackforlaravel.com/products/figma-template">Figma Template</a> - create designs and mockups</td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-warning">GOLD</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - <a href="https://backpackforlaravel.com/products/auto-translate">Auto Translate</a> - automatically translate model attributes</td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-warning">GOLD</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - New add-ons for 12 months</td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-warning">GOLD</span></td>
+    </tr>
+    <tr>
+      <td><strong>Support</strong></td>
+      <td class="text-center"></td>
+      <td class="text-center"></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - Community support</td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+      <td class="text-center"><span class="badge badge-success">FREE</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - Standard support tickets and instant AI answers</td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-primary">SILVER</span></td>
+    </tr>
+    <tr>
+      <td> &nbsp; - Priority support tickets</td>
+      <td class="text-center">-</td>
+      <td class="text-center"><span class="badge badge-warning">GOLD</span></td>
+    </tr>
   </tbody>
 </table>
 
@@ -203,12 +380,10 @@ Both `backpack/crud` and `backpack/pro` will keep receiving active attention, ma
 <a name="no-license-needed-on-localhost"></a>
 ## Add-ons
 
-In addition to our main packages (`backpack\crud` and `backpack\pro`), whose features we've detailed above, we've also developed a series of single-purpose Backpack add-ons. Most developers won't need these, but those who do will be grateful that we took the time:
-    - some free: `backpack\permissionmanager`, `backpack\translation-manager`, `backpack\langfile-manager`, `backpack\language-switcher`, `backpack\settings`, `backpack\pagemanager`, `backpack\menucrud`, `backpack\newscrud`, `backpack\filemanager`, `backpack\logmanager`, `backpack\backupmanager`, `backpack\download-operation`, `backpack\medialibrary-uploaders`, `backpack\pan-panel`, `backpack\activity-log`, `backpack\revise-operation` etc. <span class="badge badge-pill badge-success">FREE</span>
-    - some paid: `backpack\devtools`, `backpack\figma-template`, `backpack\calendar-operation`, `backpack\report-operation`, `backpack\dataform-modal`, `backpack\omnisearch`, `backpack\auto-translate`, `backpack\multi-auth` <span class="badge badge-pill badge-warning">PAID EXTRA</span>
+The table above includes official add-ons for common use cases. See the [official add-ons page](/docs/7.x/add-ons-official) for descriptions and installation links.
 
 We also encourage our community to build third-party add-ons (we've made it [super easy](/docs/{{version}}/add-ons-tutorial-using-the-addon-skeleton)). Our plan is to create more and more add-ons, as we discover more recurring problems, that we can solve for Laravel freelancers and development teams.
 
 For more information, see:
-- [our add-ons page](https://backpackforlaravel.com/addons) for more add-ons (including third-party add-ons);
+- [our add-ons page](https://backpackforlaravel.com/addons) for more add-ons (including third-party & community add-ons);
 - [our pricing page](https://backpackforlaravel.com/pricing) for the first-party add-ons that we think are _so good_, that they're worth paying for;
