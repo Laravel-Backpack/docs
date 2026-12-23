@@ -59,7 +59,7 @@ Backpack assumes you already have your Eloquent Models properly set up. If you d
 
 ### Create your CRUDs
 
-For each Eloquent model you want to have an admin panel, run:
+For each Eloquent model you want to have an admin panel, use the [CRUD generator](https://backpackforlaravel.com/laravel-crud-generator):
 
 ```bash
 php artisan backpack:crud {model} # use the model name, in singular

@@ -63,7 +63,7 @@ The table compares Free with paid features and add-ons. The badges identify the 
       <td class="text-center"></td>
     </tr>
     <tr>
-      <td> &nbsp; - <a href="/docs/7.x/crud-operation-list" class="font-weight-bold">List Operation</a></td>
+      <td> &nbsp; - <a href="/docs/7.x/crud-operation-list-entries" class="font-weight-bold">List Operation</a></td>
       <td class="text-center"><span class="badge badge-success">FREE</span></td>
       <td class="text-center"><span class="badge badge-success">FREE</span></td>
     </tr>
@@ -162,7 +162,7 @@ The table compares Free with paid features and add-ons. The badges identify the 
       <td class="text-center"><span class="badge badge-success">FREE</span></td>
     </tr>
     <tr>
-      <td> &nbsp; - <strong>Revise Operation</strong> &nbsp; <a href="/docs/7.x/crud-operation-revise"><i class="fe fe-book-open icon-small"></i></a></td>
+      <td> &nbsp; - <strong>Revise Operation</strong> &nbsp; <a href="/docs/7.x/crud-operation-revisions"><i class="fe fe-book-open icon-small"></i></a></td>
       <td class="text-center"><span class="badge badge-success">FREE</span></td>
       <td class="text-center"><span class="badge badge-success">FREE</span></td>
     </tr>

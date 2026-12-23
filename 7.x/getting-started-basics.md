@@ -58,7 +58,7 @@ After you [install Backpack](/docs/{{version}}/installation) (don't do it now), 
 
 This is where it gets interesting. As soon as you [install Backpack](/docs/{{version}}/installation) in your project, you can create **CRUDs** for your admins to easily manipulate database entries. Let's browse through a simple example of creating a CRUD administration panel for a Tag entity.
 
-You can generate everything a CRUD needs using one of the methods below:
+You can [generate a Laravel CRUD](https://backpackforlaravel.com/laravel-crud-generator) and everything it needs using one of the methods below:
 
 ---
 

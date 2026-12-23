@@ -6,6 +6,8 @@ Backpack also provides ways to quickly write code inside your admin panels, for 
 - [Backpack Generators](https://github.com/laravel-backpack/generators/) (FREE) - a command-line interface that has already been installed in your project;
 - [Backpack DevTools](/products/devtools) (PAID) - a web interface that helps do all of the above and more, from a browser;
 
+If you just want the short version, see how our [Laravel CRUD generator](https://backpackforlaravel.com/laravel-crud-generator) works, step by step.
+
 <a name="cli"></a>
 ## Command-Line Interface (CLI) - <span class="badge badge-pill badge-success">FREE</span>
 

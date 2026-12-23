@@ -24,7 +24,7 @@ php artisan migrate
 
 > **Note:** If you have a lot of database tables to generate, we heavily recommend **our paid addon - [Backpack DevTools](https://backpackforlaravel.com/products/devtools).** It's a GUI that helps you generate Migrations, Models (complete with relationships) and CRUDs from the browser. It does cost extra, but it's well worth the price if you use Backpack regularly or your models are not dead-simple.
 
-Now that we have the ```tags``` table in the database, let's generate the actual files we'll be using:
+Now that we have the ```tags``` table in the database, let's use Backpack's [Laravel CRUD generator](https://backpackforlaravel.com/laravel-crud-generator) to create the actual files we'll be using:
 
 ```zsh
 php artisan backpack:crud tag  #use singular, not plural
